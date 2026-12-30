@@ -1,8 +1,8 @@
-# Privacy Policy — Noor Al-Quran
+# Privacy Policy — Amar Quran
 
-Last updated: 30 December 2026
+Last updated: 31 December 2026
 
-Noor Al-Quran is a Quran reading app that uses the Quran Foundation APIs, from
+Amar Quran is a Quran reading app that uses the Quran Foundation APIs, from
 the makers of Quran.com and QuranReflect. This policy explains what the app stores
 and what it does not collect. It matches the in-app **Settings → Privacy and data**
 screen.
@@ -79,4 +79,4 @@ and the "Last updated" date above will change.
 ## Contact
 
 Questions about this policy: use the developer contact address shown on the
-Noor Al-Quran store listing.
+Amar Quran store listing.

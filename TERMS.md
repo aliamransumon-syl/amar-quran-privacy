@@ -1,13 +1,13 @@
-# Terms of Use — Noor Al-Quran
+# Terms of Use — Amar Quran
 
-Last updated: 30 December 2026
+Last updated: 31 December 2026
 
-These terms apply when you use the Noor Al-Quran app. If you do not agree with
+These terms apply when you use the Amar Quran app. If you do not agree with
 them, please do not use the app.
 
 ## The app
 
-Noor Al-Quran is free. It has no account, no advertising and nothing to buy. You
+Amar Quran is free. It has no account, no advertising and nothing to buy. You
 may use it to read, hear and study the Quran.
 
 ## The Quran content
@@ -56,4 +56,4 @@ the date above will change.
 ## Contact
 
 Questions about these terms: use the developer contact address shown on the
-Noor Al-Quran store listing.
+Amar Quran store listing.
